@@ -461,7 +461,8 @@
                         2017,
                         2018,
                         2019,
-                        2022
+                        2022,
+						2027
                     ],
                     "rarity": "Common",
                     "second_hand_cost": "Normal",
@@ -489,13 +490,13 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04482584"
                 },
                 {
-                    "name": "LostWord ~ Moon Battle Type Servant ver.",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "name": "LostWord ~ Lunar Battle Type Servant ver.",
+                    "id": "1322",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1322_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1322.html"
                 },
                 {
                     "name": "Inu (Dog) ver.",
@@ -533,6 +534,16 @@
                     "price_range": "$20",
                     "gift_link": "https://www.gift-gift.jp/nui/nui903.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04230793"
+                },
+                {
+                    "name": "Mini Plush Kourindou ver.",
+                    "id": "1334",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1334.jpg",
+                    "release_dates": [
+                        2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1334.html",
+                    "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04875706"
                 }
             ],
             "mannakas": [
@@ -541,7 +552,8 @@
                     "id": "1078",
                     "img": "https://www.gift-gift.jp/nui/files/images/nui1078_01.jpg",
                     "release_dates:": [
-                        2024
+                        2024,
+						2027
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1078.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04480781"
@@ -669,6 +681,16 @@
                     "price_range": "$20",
                     "gift_link": "https://www.gift-gift.jp/nui/nui901.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04230791"
+                },
+                {
+                    "name": "Mini Plush Kourindou ver.",
+                    "id": "1333",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1333.jpg",
+                    "release_dates": [
+                        2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1333.html",
+                    "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04875705"
                 }
             ],
             "mannakas": [
@@ -677,7 +699,8 @@
                     "id": "1076",
                     "img": "https://www.gift-gift.jp/nui/files/images/nui1076_01.jpg",
                     "release_dates": [
-                        2024
+                        2024,
+						2027
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1076.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04480779"
@@ -944,12 +967,12 @@
                 },
                 {
                     "name": "LostWord ~ The Blooming Devil's Little Sister ver.",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "id": "1280",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1280_01.jpg",
                     "release_dates": [
                         2026
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1280.html"
                 }
             ],
             "straps": [
@@ -983,7 +1006,8 @@
                     "id": "1077",
                     "img": "https://www.gift-gift.jp/nui/files/images/nui1077_01.jpg",
                     "release_dates": [
-                        2024
+                        2024,
+						2027
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1077.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04480780"
@@ -1401,13 +1425,13 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04556575"
                 },
 				{
-                    "name": "LostWord ~ Moon Battle Gardener ver.",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "name": "LostWord ~ Lunar War Gardener ver.",
+                    "id": "1321",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1321_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1321.html"
                 }
             ],
             "straps": [
@@ -1741,7 +1765,17 @@
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui980.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04347187"
-                }
+                },
+				{
+					"name": "Mini Plush Kourindou ver.",
+                    "id": "1335",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1335_01.jpg",
+                    "release_dates": [
+                        2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1335.html",
+                    "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04875707"
+				}
             ],
             "mannakas": [
                 {
@@ -1976,12 +2010,12 @@
                 },
                 {
                     "name": "LostWord ~ Blooming Love Eyes ver.",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "id": "1085",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1085_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1085.html"
                 }
             ],
             "straps": [
@@ -2369,6 +2403,17 @@
                     "gift_link": "https://www.gift-gift.jp/nui/nui1224.html",
                     "amiami_link": "https://www.amiami.com/eng/search/list/?s_keywords=Touhou+Plush+Gift"
                 }
+            ],
+			"mannakas": [
+                {
+                    "name": "Medium Size ver.",
+                    "id": "1330",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1330_01.jpg",
+                    "release_dates": [
+                        2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1330.html"
+                }
             ]
         },
         {
@@ -2384,7 +2429,8 @@
                         2020,
                         2021,
                         2022,
-                        2024
+                        2024,
+						2027
                     ],
                     "rarity": "Common",
                     "second_hand_cost": "Normal",
@@ -2402,6 +2448,17 @@
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1227.html",
                     "amiami_link": "https://www.amiami.com/eng/search/list/?s_keywords=Touhou+Plush+Gift"
+                }
+            ],
+			"mannakas": [
+                {
+                    "name": "Medium Size ver.",
+                    "id": "1327",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1327_01.jpg",
+                    "release_dates": [
+                        2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1327.html"
                 }
             ]
         },
@@ -2423,6 +2480,17 @@
                     "gift_link": "https://www.gift-gift.jp/nui/nui773.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04450143"
                 }
+            ],
+			"mannakas": [
+                {
+                    "name": "Medium Size ver.",
+                    "id": "1328",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1328_01.jpg",
+                    "release_dates": [
+                        2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1328.html"
+                }
             ]
         },
         {
@@ -2436,7 +2504,8 @@
                     "release_dates": [
                         2021,
                         2022,
-                        2024
+                        2024,
+						2027
                     ],
                     "rarity": "Common",
                     "second_hand_cost": "Normal",
@@ -2488,7 +2557,8 @@
                     "release_dates": [
                         2021,
                         2022,
-                        2023
+                        2023,
+						2027
                     ],
                     "rarity": "Common",
                     "second_hand_cost": "Normal",
@@ -2508,7 +2578,8 @@
                     "release_dates": [
                         2021,
                         2022,
-                        2023
+                        2023,
+						2027
                     ],
                     "rarity": "Common",
                     "second_hand_cost": "Normal",
@@ -2546,6 +2617,17 @@
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1225.html",
                     "amiami_link": "https://www.amiami.com/eng/search/list/?s_keywords=Touhou+Plush+Gift"
+                }
+            ],
+			"mannakas": [
+                {
+                    "name": "Medium Size ver.",
+                    "id": "1329",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1329_01.jpg",
+                    "release_dates": [
+                        2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1329.html"
                 }
             ]
         },
@@ -3168,12 +3250,12 @@
             "regular": [
                 {
                     "name": "ver.1",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "id": "1324",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1324_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1324.html"
                 }
             ]
         },
@@ -3183,12 +3265,12 @@
             "regular": [
                 {
                     "name": "ver.1",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "id": "1325",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1325_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1325.html"
                 }
             ]
         },
@@ -3198,12 +3280,12 @@
             "regular": [
                 {
                     "name": "ver.1",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "id": "1326",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1326_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1326.html"
                 }
             ]
         },
@@ -3213,12 +3295,12 @@
             "regular": [
                 {
                     "name": "ver.1",
-                    "id": "9999",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui9999_01.jpg",
+                    "id": "1323",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1323_01.jpg",
                     "release_dates": [
-                        2026
+                        2027
                     ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui9999.html"
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1323.html"
                 }
             ]
         }
