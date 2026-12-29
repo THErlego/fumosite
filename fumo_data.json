@@ -546,6 +546,17 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04875706"
                 }
             ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1254",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1254_01.jpg",
+                    "release_dates:": [
+                        2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1254.html"
+                }
+            ],
             "mannakas": [
                 {
                     "name": "Medium Size ver.",
@@ -691,6 +702,17 @@
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1333.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04875705"
+                }
+            ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1252",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1252_01.jpg",
+                    "release_dates:": [
+                        2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1252.html"
                 }
             ],
             "mannakas": [
@@ -1000,6 +1022,17 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04230789"
                 }
             ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1253",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1253_01.jpg",
+                    "release_dates:": [
+                        2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1253.html"
+                }
+            ],
             "mannakas": [
                 {
                     "name": "Medium Size ver.",
@@ -1125,6 +1158,17 @@
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui979.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04347185"
+                }
+            ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1281",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1281_01.jpg",
+                    "release_dates": [
+						2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1281.html"
                 }
             ],
 			"mannakas": [
@@ -1356,6 +1400,17 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04480778"
                 }
             ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1282",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1282_01.jpg",
+                    "release_dates": [
+						2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1282.html"
+                }
+            ],
             "mannakas": [
                 {
                     "name": "Medium Size ver.",
@@ -1448,6 +1503,17 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04281062"
                 }
             ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1331",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1331_01.jpg",
+                    "release_dates": [
+						2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1331.html"
+                }
+            ],
             "mannakas": [
                 {
                     "name": "Medium Size ver.",
@@ -1533,6 +1599,17 @@
                     "second_hand_cost": "Normal",
                     "gift_link": "https://www.gift-gift.jp/nui/nui945.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04281060"
+                }
+            ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1332",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1332_01.jpg",
+                    "release_dates": [
+						2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1332.html"
                 }
             ],
             "mannakas": [
@@ -1900,16 +1977,6 @@
                     "second_hand_cost": "Normal",
                     "gift_link": "https://www.gift-gift.jp/nui/nui196.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04230795"
-                },
-                {
-                    "name": "17cm ver.",
-                    "id": "1182",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui1182_01.jpg",
-                    "release_dates": [
-                        2025,
-						2026
-                    ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui1182.html"
                 }
             ],
             "straps": [
@@ -1924,6 +1991,18 @@
                     "second_hand_cost": "Normal",
                     "gift_link": "https://www.gift-gift.jp/nui/nui808.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04287533"
+                }
+            ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1182",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1182_01.jpg",
+                    "release_dates": [
+                        2025,
+						2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1182.html"
                 }
             ],
             "mannakas": [
@@ -1999,16 +2078,6 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04482586"
                 },
                 {
-                    "name": "17cm ver.",
-                    "id": "1183",
-                    "img": "https://www.gift-gift.jp/nui/files/images/nui1183_01.jpg",
-                    "release_dates": [
-                        2025,
-						2026
-                    ],
-                    "gift_link": "https://www.gift-gift.jp/nui/nui1183.html"
-                },
-                {
                     "name": "LostWord ~ Blooming Love Eyes ver.",
                     "id": "1085",
                     "img": "https://www.gift-gift.jp/nui/files/images/nui1085_01.jpg",
@@ -2030,6 +2099,18 @@
                     "second_hand_cost": "Normal",
                     "gift_link": "https://www.gift-gift.jp/nui/nui809.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04287532"
+                }
+            ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1182",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1182_01.jpg",
+                    "release_dates": [
+                        2025,
+						2026
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1182.html"
                 }
             ],
             "mannakas": [
@@ -2117,6 +2198,17 @@
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04417662"
                 }
             ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1320",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1320_01.jpg",
+                    "release_dates": [
+						2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1320.html"
+                }
+            ],
             "mannakas": [
                 {
                     "name": "Medium Size ver.",
@@ -2188,6 +2280,17 @@
                     ],
                     "gift_link": "https://www.gift-gift.jp/nui/nui1074.html",
                     "amiami_link": "https://www.amiami.com/eng/detail/?gcode=GOODS-04480777"
+                }
+            ],
+			"ichinana": [
+                {
+                    "name": "Smaller Size ver.",
+                    "id": "1319",
+                    "img": "https://www.gift-gift.jp/nui/files/images/nui1319_01.jpg",
+                    "release_dates": [
+						2027
+                    ],
+                    "gift_link": "https://www.gift-gift.jp/nui/nui1319.html"
                 }
             ],
 			"mannakas": [
